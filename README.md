@@ -1,16 +1,22 @@
-## Hi there 👋
+# Homvizo
 
-<!--
-**homvizo/homvizo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Homvizo is a US online store by Spotfree Inc — kitchen & home appliances, home improvement, pet, outdoor, fitness & beauty essentials.
 
-Here are some ideas to get you started:
+## Visit Homvizo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Homvizo home & lifestyle store](https://homvizo.com)
+- [Kitchen & home appliances collection](https://homvizo.com/collections/kitchen-home-appliances)
+
+## Homvizo profiles
+
+- [Homvizo on Linktree](https://linktr.ee/homvizo)
+- [Homvizo on YouTube](https://www.youtube.com/@homvizo)
+- [Homvizo on Gravatar](https://gravatar.com/homvizo)
+- [Homvizo on WordPress](https://homvizo.wordpress.com/)
+- [Homvizo on Ko-fi](https://ko-fi.com/homvizo)
+- [Homvizo on Medium](https://medium.com/@homvizo)
+- [Homvizo Instagram profile](https://www.instagram.com/homvizo/)
+- [Homvizo Facebook page](https://www.facebook.com/profile.php?id=61598001029538)
+- [Homvizo Pinterest profile](https://www.pinterest.com/homvizo/)
+- [Homvizo on Pearltrees](https://www.pearltrees.com/homvizo)
+- [Homvizo on Tumblr](https://homvizo.tumblr.com/)
