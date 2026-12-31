@@ -41,3 +41,4 @@ Homvizo is a US online store by Spotfree Inc — kitchen & home appliances, home
 - [Homvizo on SlideShare](https://www.slideshare.net/brianmdoran0)
 
 - [Homvizo on Goodreads](https://www.goodreads.com/homvizo)
+- [Homvizo on Academia.edu](https://independent.academia.edu/HomvizoStore)
